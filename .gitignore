@@ -1,0 +1,29 @@
+# ModelSim / Simulation directories and files
+simulation/
+work/
+transcript
+*.wlf
+*.mpf
+*.mti
+
+# Quartus generated files (Netlists, routing, etc.)
+*.vo
+*.sdo
+*.xrf
+*.sft
+*.csd
+*.qdb
+*.qpg
+*.qtl
+_vmake
+_info
+
+# Quartus temporary directories
+db/
+incremental_db/
+output_files/
+
+# Backup and temporary files
+*.bak
+*~
+*.swp

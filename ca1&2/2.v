@@ -1,0 +1,36 @@
+`timescale 1ns/1ns
+module oc3input(input a,b,c,output y0,y1);
+	supply1 vdd;
+	supply0 gnd;
+	wire x,y,z,j,q,w,t,k,p,m,d,f,h;
+	pmos #(5,6,7) (x,vdd,~a);
+	pmos #(5,6,7) (x,vdd,~c);
+	pmos #(5,6,7) (y1,x,~b);
+	pmos #(5,6,7) (y,vdd,~a);
+	pmos #(5,6,7) (y1,y,~c);
+	nmos #(3,4,5) (z,gnd,~a);
+	nmos #(3,4,5) (j,z,~c);
+	nmos #(3,4,5) (j,gnd,~b);
+	nmos #(3,4,5) (y1,j,~a);
+	nmos #(3,4,5) (y1,j,~c);
+	pmos #(5,6,7) (q,vdd,a);
+	pmos #(5,6,7) (w,q,~b);
+	pmos #(5,6,7) (t,vdd,~a);
+	pmos #(5,6,7) (w,t,b);
+	pmos #(5,6,7) (y0,w,c);
+	pmos #(5,6,7) (k,vdd,a);
+	pmos #(5,6,7) (p,k,b);
+	pmos #(5,6,7) (m,vdd,~a);
+	pmos #(5,6,7) (p,m,~b);
+	pmos #(5,6,7) (y0,p,~c);
+	nmos #(3,4,5) (d,gnd,a);
+	nmos #(3,4,5) (d,gnd,b);
+	nmos #(3,4,5) (f,d,~a);
+	nmos #(3,4,5) (f,d,~b);
+	nmos #(3,4,5) (f,gnd,~c);
+	nmos #(3,4,5) (y0,f,c);
+	nmos #(3,4,5) (h,f,a);
+	nmos #(3,4,5) (h,f,~b);
+	nmos #(3,4,5) (y0,h,~a);
+	nmos #(3,4,5) (y0,h,b);
+endmodule

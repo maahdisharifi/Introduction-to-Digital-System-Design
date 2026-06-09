@@ -1,0 +1,3 @@
+# Introduction to Digital System Design
+
+This repository contains the practical computer assignments and technical reports for the "Introduction to Digital System Design" course, demonstrating my foundational skills in hardware description and logic synthesis. The projects encompass various digital circuits and systems implemented in Verilog HDL, featuring both behavioral and structural modeling, alongside their respective testbenches for verification. All designs were developed, simulated, and synthesized utilizing industry-standard EDA tools such as ModelSim and Intel Quartus. Within each assignment directory, complete source codes are provided.
